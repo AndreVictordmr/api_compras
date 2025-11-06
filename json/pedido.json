@@ -1,0 +1,21 @@
+{
+    "sacola": {
+        "01": {
+            "codigo": "01",
+            "nome": "Camisa polo",
+            "quantidade": 1,
+            "valor_unitario": 4500,
+            "tamanho": "P",
+            "cor": "azul",
+            "image_url": " "
+        },
+        "02": {
+            "codigo": "02",
+            "nome": "tenis",
+            "quantidade": 3,
+            "valor_unitario": 30000,
+            "tamanho": "43",
+            "cor": "azul"
+        }
+    }
+}
